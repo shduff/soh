@@ -7,7 +7,7 @@
 .phone-photo{display:none}
 @media(max-width: 800px){
  body{width:100%!important;margin:0;font-size:17px!important;line-height:1.45;overflow-wrap:anywhere}
- #scrapbook{padding:0!important}
+ #scrapbook{padding:clamp(10px,3vw,18px)!important}
  #scrapbook *,#scrapbook{box-sizing:border-box;max-width:100%}
  #scrapbook div,#scrapbook h2,#scrapbook p,#scrapbook ol{position:static!important;float:none!important;width:100%!important;height:auto!important;margin:0!important;background:none!important;color:#212121!important;transform:none!important;border-radius:0!important;opacity:1!important;font-size:inherit}
  #scrapbook div{padding:0!important;font-size:17px!important}
@@ -41,6 +41,17 @@
         margin: 1em 0;
     }
     </style>
+<style>
+#scrapbook #banner{position:relative!important;height:auto!important;overflow:hidden;background:none!important}
+#scrapbook #banner img.phone-photo{display:block;width:100%;height:auto}
+#scrapbook #banner h2.name{
+ position:absolute!important;top:8%;right:4%;width:auto!important;
+ padding:.42em .65em!important;margin:0!important;border-radius:.25em!important;
+ background:rgba(15,18,14,.76)!important;color:#fff!important;
+ font: bold clamp(14px,2.1vw,30px)/1.2 Helvetica,Arial,sans-serif!important;
+}
+@media(max-width:800px){#scrapbook #banner h2.name{font-size:clamp(13px,4.25vw,26px)!important}}
+</style>
 </head>
 
 <body>
